@@ -1,0 +1,7 @@
+C:\Users\UCA40427\Downloads\Duran Masfil_Jolinho Chuney _ T1\Duran Masfil_Jolinho Chuney _ T1\obj\Debug\Duran Masfil_Jolinho Chuney _ T1.csproj.AssemblyReference.cache
+C:\Users\UCA40427\Downloads\Duran Masfil_Jolinho Chuney _ T1\Duran Masfil_Jolinho Chuney _ T1\obj\Debug\Duran Masfil_Jolinho Chuney _ T1.csproj.CoreCompileInputs.cache
+C:\Users\UCA40427\Downloads\Duran Masfil_Jolinho Chuney _ T1\Duran Masfil_Jolinho Chuney _ T1\bin\Debug\Duran Masfil_Jolinho Chuney _ T1.exe.config
+C:\Users\UCA40427\Downloads\Duran Masfil_Jolinho Chuney _ T1\Duran Masfil_Jolinho Chuney _ T1\bin\Debug\Duran Masfil_Jolinho Chuney _ T1.exe
+C:\Users\UCA40427\Downloads\Duran Masfil_Jolinho Chuney _ T1\Duran Masfil_Jolinho Chuney _ T1\bin\Debug\Duran Masfil_Jolinho Chuney _ T1.pdb
+C:\Users\UCA40427\Downloads\Duran Masfil_Jolinho Chuney _ T1\Duran Masfil_Jolinho Chuney _ T1\obj\Debug\Duran Masfil_Jolinho Chuney _ T1.exe
+C:\Users\UCA40427\Downloads\Duran Masfil_Jolinho Chuney _ T1\Duran Masfil_Jolinho Chuney _ T1\obj\Debug\Duran Masfil_Jolinho Chuney _ T1.pdb
